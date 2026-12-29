@@ -6,7 +6,7 @@
 - Every topic: plain-language intuition → **step-by-step derivation with one equation below another** (serif math style, sub/superscripts rendered) → redrawable block diagram → formula card → worked numerical → timed lecture link → PYQs with hidden answers.
 - PYQ Vault (module/year filter, search, reveal-all), global search (`/`), light/dark theme, mark-as-studied progress (`asp.progress.v1`).
 
-## Content map (6 modules, 25 topics, 73 PYQs)
+## Content map (6 modules, 27 topics, 121 PYQs)
 
 | Module | Topics | Derivation core |
 |---|---|---|
